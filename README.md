@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on Projects
+- 🌱 I’m currently learning Git
+- 📫 How to reach me: tarunrajeshk@gmail.com
+- ⚡ Fun fact: 👍
+
 <!--
 **tarunrajeshk/tarunrajeshk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
